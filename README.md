@@ -29,7 +29,7 @@ nazish = {
     "learning": "adversarial prompt injection, defensive APIs, LangChain multi-agent workflows",
     "speaks":   ["English", "Urdu"],
     "rule":     "build secure by design. test every assumption before pushing to production.",
-    "pronouns": "he/him",
+    "pronouns": "she/her",
 }
 ```
 
