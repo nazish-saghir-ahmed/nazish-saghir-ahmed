@@ -3,20 +3,7 @@
 
 <sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<img src="./assets/pet-about.svg" width="100%" alt="About NazishSaghirAhmed" />
-
-<a href="https://github.com/nazish-saghir-ahmed/nazish-saghir-ahmed"><img src="./assets/pet-card-0.svg" width="49%" alt="nazish-saghir-ahmed: A growing collection of my cybersecurity, AI, Python, and JavaScript projects built throughout my BS degree — documenting my learning, experiments, and progress toward becoming a cybersecurity professional." /></a>
-<a href="https://github.com/nazish-saghir-ahmed/RAG-based-medical-chatbot"><img src="./assets/pet-card-1.svg" width="49%" alt="RAG-based-medical-chatbot: No description provided." /></a>
-<a href="https://github.com/nazish-saghir-ahmed/Querify"><img src="./assets/pet-card-2.svg" width="49%" alt="Querify: Schema-aware text-to-SQL with ambiguity detection, interactive clarification, query validation, and read-only execution." /></a>
-<a href="https://github.com/nazish-saghir-ahmed/Clone_Higgsfield_AI"><img src="./assets/pet-card-3.svg" width="49%" alt="Clone_Higgsfield_AI: No description provided." /></a>
-
-<img src="./assets/pet-stack.svg" width="100%" alt="Top Languages" />
-
-<img src="./assets/pet-log.svg" width="100%" alt="Contribution Care Log" />
-
-[GitHub](https://github.com/nazish-saghir-ahmed)
-
-<sub>Code Pet · fed by real GitHub contributions · self-hosted via GitHub Actions</sub>
+<img src="./assets/pet-log.svg" width="100%" alt="Contribution Care Log for @nazish-saghir-ahmed" />
 <!-- CODE-PET:END -->
 
 <p align="center">

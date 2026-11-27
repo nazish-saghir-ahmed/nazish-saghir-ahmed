@@ -7,13 +7,7 @@ import os
 from pathlib import Path
 
 from fetch_github import fetch_github_profile
-from render_svgs import (
-    render_pet_about,
-    render_pet_card,
-    render_pet_device,
-    render_pet_log,
-    render_pet_stack,
-)
+from render_svgs import render_pet_device, render_pet_log
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS_DIR = ROOT / "assets"
@@ -24,36 +18,13 @@ END_MARKER = "<!-- CODE-PET:END -->"
 def build_code_pet_block(data: dict) -> str:
     login = data["login"]
     name = data.get("name") or login
-    repos = data.get("repos", [])
-
-    repo_links = []
-    for idx, repo in enumerate(repos[:4]):
-        url = repo["url"]
-        rname = repo["name"]
-        desc = repo.get("description") or rname
-        repo_links.append(
-            f'<a href="{url}"><img src="./assets/pet-card-{idx}.svg" width="49%" alt="{rname}: {desc}" /></a>'
-        )
-
-    repos_block = "\n".join(repo_links)
-    website_link = f" · [Website]({data['website']})" if data.get("website") else ""
 
     return f"""{START_MARKER}
 <img src="./assets/pet-device.svg" width="100%" alt="{name}'s code pet" />
 
 <sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
 
-<img src="./assets/pet-about.svg" width="100%" alt="About {name}" />
-
-{repos_block}
-
-<img src="./assets/pet-stack.svg" width="100%" alt="Top Languages" />
-
-<img src="./assets/pet-log.svg" width="100%" alt="Contribution Care Log" />
-
-[GitHub](https://github.com/{login}){website_link}
-
-<sub>Code Pet · fed by real GitHub contributions · self-hosted via GitHub Actions</sub>
+<img src="./assets/pet-log.svg" width="100%" alt="Contribution Care Log for @{login}" />
 {END_MARKER}"""
 
 
@@ -91,14 +62,7 @@ def main() -> None:
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
 
     (ASSETS_DIR / "pet-device.svg").write_text(render_pet_device(data), encoding="utf-8")
-    (ASSETS_DIR / "pet-about.svg").write_text(render_pet_about(data), encoding="utf-8")
-    (ASSETS_DIR / "pet-stack.svg").write_text(render_pet_stack(data), encoding="utf-8")
     (ASSETS_DIR / "pet-log.svg").write_text(render_pet_log(data), encoding="utf-8")
-
-    for idx, repo in enumerate(data.get("repos", [])[:4]):
-        (ASSETS_DIR / f"pet-card-{idx}.svg").write_text(
-            render_pet_card(repo, idx), encoding="utf-8"
-        )
 
     update_readme(ROOT / "README.md", build_code_pet_block(data))
     print(f"Generated Code Pet assets for @{data['login']} in {ASSETS_DIR}")

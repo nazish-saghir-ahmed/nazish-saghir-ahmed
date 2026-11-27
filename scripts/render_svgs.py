@@ -39,27 +39,27 @@ def _wrap_lines(text: str, width: int, max_lines: int) -> list[str]:
 
 def _habitat_defs(grad_id: str = "habitat") -> str:
     return f"""
-    <radialGradient id="{grad_id}" cx="50%" cy="42%" r="68%">
-      <stop offset="0%" stop-color="#14425a"/>
-      <stop offset="55%" stop-color="#0b2433"/>
-      <stop offset="100%" stop-color="#061219"/>
+    <radialGradient id="{grad_id}" cx="50%" cy="42%" r="70%">
+      <stop offset="0%" stop-color="#2b080b"/>
+      <stop offset="55%" stop-color="#140507"/>
+      <stop offset="100%" stop-color="#0A0A0A"/>
     </radialGradient>"""
 
 
 def _fireflies_svg(count: int = 12, width: int = 880, height: int = 330) -> str:
     coords = [
-        (74, 82, 2.2, "#fde68a", 6.2, -1.1),
-        (158, 224, 1.8, "#a7f3d0", 7.4, -3.2),
-        (232, 108, 2.6, "#fde68a", 5.8, -0.6),
-        (312, 274, 1.7, "#a7f3d0", 8.1, -4.5),
-        (560, 96, 2.4, "#a7f3d0", 6.5, -2.0),
-        (648, 246, 2.0, "#fde68a", 7.0, -5.1),
-        (724, 128, 2.8, "#fde68a", 5.4, -1.7),
-        (798, 210, 1.9, "#a7f3d0", 8.6, -3.8),
-        (118, 286, 2.1, "#fde68a", 6.8, -2.7),
-        (430, 58, 1.6, "#a7f3d0", 7.8, -4.0),
-        (690, 68, 2.2, "#a7f3d0", 6.0, -0.9),
-        (830, 112, 1.8, "#fde68a", 7.2, -5.5),
+        (74, 82, 2.2, "#E5EE4E", 6.2, -1.1),
+        (158, 224, 1.8, "#ECBDD8", 7.4, -3.2),
+        (232, 108, 2.6, "#E5EE4E", 5.8, -0.6),
+        (312, 274, 1.7, "#ECBDD8", 8.1, -4.5),
+        (560, 96, 2.4, "#ECBDD8", 6.5, -2.0),
+        (648, 246, 2.0, "#E5EE4E", 7.0, -5.1),
+        (724, 128, 2.8, "#E5EE4E", 5.4, -1.7),
+        (798, 210, 1.9, "#ECBDD8", 8.6, -3.8),
+        (118, 286, 2.1, "#E5EE4E", 6.8, -2.7),
+        (430, 58, 1.6, "#ECBDD8", 7.8, -4.0),
+        (690, 68, 2.2, "#ECBDD8", 6.0, -0.9),
+        (830, 112, 1.8, "#E5EE4E", 7.2, -5.5),
     ]
     out = []
     for x, y, r, color, dur, delay in coords[:count]:
@@ -108,13 +108,13 @@ def render_pet_device(data: dict[str, Any]) -> str:
     c3 = langs[2]["color"] if len(langs) > 2 else "#4ade80"
 
     if state == "vivid":
-        pill_bg, pill_fg, pill_text = "#4ade80", "#052e16", f"WEEK {weekly} · VIVID"
+        pill_bg, pill_fg, pill_text = "#E5EE4E", "#0A0A0A", f"WEEK {weekly} · VIVID"
         caption = "A full year of weeks: vivid."
     elif state == "sleeping":
-        pill_bg, pill_fg, pill_text = "#334155", "#cbd5e1", f"QUIET · SLEEPING"
+        pill_bg, pill_fg, pill_text = "#27272a", "#d4d4d8", "QUIET · SLEEPING"
         caption = "Resting until the next commit."
     else:
-        pill_bg, pill_fg, pill_text = "#2dd4bf", "#042f2e", f"WEEK {weekly} · ACTIVE"
+        pill_bg, pill_fg, pill_text = "#A21517", "#FFFFFF", f"WEEK {weekly} · ACTIVE"
         caption = f"{meter}/13 weeks toward full meter."
 
     # Halo & stars for vivid state
@@ -243,7 +243,7 @@ def render_pet_device(data: dict[str, Any]) -> str:
   </defs>
 
   <!-- Outer Device Frame -->
-  <rect width="880" height="480" rx="28" fill="#0b0f14" stroke="#1e293b" stroke-width="1.5"/>
+  <rect width="880" height="480" rx="28" fill="#0A0A0A" stroke="#A21517" stroke-opacity="0.7" stroke-width="1.5"/>
 
   <!-- Habitat Scene -->
   <g clip-path="url(#scene-clip)">
@@ -253,7 +253,7 @@ def render_pet_device(data: dict[str, Any]) -> str:
     {stars_svg}
 
     <!-- Top Header Inside Scene -->
-    <text x="44" y="54" font-family="{FONT_MONO}" font-size="12" font-weight="600" letter-spacing="1.6" fill="#a7f3d0">CODE PET · @{login}</text>
+    <text x="44" y="54" font-family="{FONT_MONO}" font-size="12" font-weight="600" letter-spacing="1.6" fill="#E5EE4E">CODE PET · @{login}</text>
     <g transform="translate(674 36)">
       <rect width="162" height="26" rx="13" fill="{pill_bg}"/>
       <text x="81" y="17" text-anchor="middle" font-family="{FONT_MONO}" font-size="11" font-weight="700" letter-spacing="0.8" fill="{pill_fg}">{pill_text}</text>
@@ -449,13 +449,13 @@ def render_pet_log(data: dict[str, Any]) -> str:
                 ratio = cnt / max_cnt
                 op = "1"
                 if ratio < 0.25:
-                    fill = "#134e4a"
+                    fill = "#5c0d10"
                 elif ratio < 0.5:
-                    fill = "#0f766e"
+                    fill = "#A21517"
                 elif ratio < 0.75:
-                    fill = "#2dd4bf"
+                    fill = "#e11d48"
                 else:
-                    fill = "#5eead4"
+                    fill = "#E5EE4E"
             cx = 36 + w_idx * 18
             cy = 74 + d_idx * 18
             cells.append(
@@ -470,8 +470,8 @@ def render_pet_log(data: dict[str, Any]) -> str:
   <defs>
     {_habitat_defs("log-bg")}
   </defs>
-  <rect width="880" height="264" rx="22" fill="url(#log-bg)" stroke="#1e293b" stroke-width="1.2"/>
-  <text x="36" y="44" font-family="{FONT_MONO}" font-size="11" font-weight="600" letter-spacing="1.8" fill="#a7f3d0">CARE LOG · 26 WEEKS</text>
+  <rect width="880" height="264" rx="22" fill="url(#log-bg)" stroke="#A21517" stroke-opacity="0.65" stroke-width="1.2"/>
+  <text x="36" y="44" font-family="{FONT_MONO}" font-size="11" font-weight="600" letter-spacing="1.8" fill="#E5EE4E">CARE LOG · 26 WEEKS</text>
 
   <!-- 26x7 Heatmap -->
   {"".join(cells)}
@@ -485,7 +485,7 @@ def render_pet_log(data: dict[str, Any]) -> str:
     <text x="0" y="104" font-family="{FONT_SANS}" font-size="24" font-weight="700" fill="#f8fafc">{best} days</text>
 
     <text x="0" y="138" font-family="{FONT_MONO}" font-size="11" letter-spacing="1.5" fill="#94a3b8">MEALS THIS YEAR</text>
-    <text x="0" y="166" font-family="{FONT_SANS}" font-size="24" font-weight="700" fill="#2dd4bf">{total:,}</text>
+    <text x="0" y="166" font-family="{FONT_SANS}" font-size="24" font-weight="700" fill="#E5EE4E">{total:,}</text>
   </g>
 </svg>
 """
