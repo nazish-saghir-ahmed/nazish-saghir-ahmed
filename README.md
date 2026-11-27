@@ -1,3 +1,24 @@
+<!-- CODE-PET:START -->
+<img src="./assets/pet-device.svg" width="100%" alt="NazishSaghirAhmed's code pet" />
+
+<sub>My pet grows with my real contributions: a 13-week streak fills its meter, a full year of weeks makes it glow, and two quiet weeks put it to sleep until my next commit.</sub>
+
+<img src="./assets/pet-about.svg" width="100%" alt="About NazishSaghirAhmed" />
+
+<a href="https://github.com/nazish-saghir-ahmed/nazish-saghir-ahmed"><img src="./assets/pet-card-0.svg" width="49%" alt="nazish-saghir-ahmed: A growing collection of my cybersecurity, AI, Python, and JavaScript projects built throughout my BS degree — documenting my learning, experiments, and progress toward becoming a cybersecurity professional." /></a>
+<a href="https://github.com/nazish-saghir-ahmed/RAG-based-medical-chatbot"><img src="./assets/pet-card-1.svg" width="49%" alt="RAG-based-medical-chatbot: No description provided." /></a>
+<a href="https://github.com/nazish-saghir-ahmed/Querify"><img src="./assets/pet-card-2.svg" width="49%" alt="Querify: Schema-aware text-to-SQL with ambiguity detection, interactive clarification, query validation, and read-only execution." /></a>
+<a href="https://github.com/nazish-saghir-ahmed/Clone_Higgsfield_AI"><img src="./assets/pet-card-3.svg" width="49%" alt="Clone_Higgsfield_AI: No description provided." /></a>
+
+<img src="./assets/pet-stack.svg" width="100%" alt="Top Languages" />
+
+<img src="./assets/pet-log.svg" width="100%" alt="Contribution Care Log" />
+
+[GitHub](https://github.com/nazish-saghir-ahmed)
+
+<sub>Code Pet · fed by real GitHub contributions · self-hosted via GitHub Actions</sub>
+<!-- CODE-PET:END -->
+
 <p align="center">
   <a href="https://github.com/nazish-saghir-ahmed"><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0A0A0A,100:A21517&height=220&section=header&text=Nazish%20Saghir&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Cybersecurity%20%2B%20AI%20Systems%20Builder%20%C2%B7%20UET%20Lahore&descSize=24&descAlignY=64" width="100%" alt="Nazish Saghir, Cybersecurity and AI Systems Builder" /></a>
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=E5EE4E&background=0A0A0A&center=true&vCenter=true&width=854&height=64&lines=%3E+cybersecurity+undergrad+%40+uet+lahore.;%3E+notebook+to+production-grade+ai+systems.;%3E+building+carebot+rag+%26+open-higgsfield.;%3E+now%3A+defensive+backend+%26+ai-augmented+prototyping." width="100%" alt="Cybersecurity undergrad @ UET Lahore. Notebook to production-grade AI systems. Building CareBot RAG & Open-Higgsfield. Now: defensive backend & AI-augmented prototyping." />
