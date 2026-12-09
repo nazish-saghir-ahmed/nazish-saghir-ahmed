@@ -84,19 +84,23 @@
   <circle class="fly" cx="690" cy="68" r="2.2" fill="#ECBDD8" style="animation-duration:6.0s;animation-delay:-0.9s"/>
   <circle class="fly" cx="830" cy="112" r="1.8" fill="#E5EE4E" style="animation-duration:7.2s;animation-delay:-5.5s"/>
     
-    
+    <path class="twinkle" style="animation-delay:0.0s" fill="#fde68a" d="M285 102 L287.2 107.8 L293 110 L287.2 112.2 L285 118 L282.8 112.2 L277 110 L282.8 107.8 Z"/>
+    <path class="twinkle" style="animation-delay:0.4s" fill="#fde68a" d="M595 110 L597.2 115.8 L603 118 L597.2 120.2 L595 126 L592.8 120.2 L587 118 L592.8 115.8 Z"/>
+    <path class="twinkle" style="animation-delay:0.8s" fill="#fde68a" d="M315 247 L317.2 252.8 L323 255 L317.2 257.2 L315 263 L312.8 257.2 L307 255 L312.8 252.8 Z"/>
+    <path class="twinkle" style="animation-delay:1.2s" fill="#fde68a" d="M570 242 L572.2 247.8 L578 250 L572.2 252.2 L570 258 L567.8 252.2 L562 250 L567.8 247.8 Z"/>
+    <path class="twinkle" style="animation-delay:1.6s" fill="#fde68a" d="M440 54 L442.2 59.8 L448 62 L442.2 64.2 L440 70 L437.8 64.2 L432 62 L437.8 59.8 Z"/>
 
     <!-- Top Header Inside Scene -->
     <text x="44" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#E5EE4E">CODE PET · @NAZISH-SAGHIR-AHMED</text>
     <g transform="translate(674 36)">
-      <rect width="162" height="26" rx="13" fill="#27272a"/>
-      <text x="81" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#d4d4d8">QUIET · SLEEPING</text>
+      <rect width="162" height="26" rx="13" fill="#A21517"/>
+      <text x="81" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">WEEK 1 · ACTIVE</text>
     </g>
 
     <!-- Creature -->
     <g transform="translate(440 198) scale(0.86)">
       <ellipse class="shadow" cx="0" cy="64" rx="48" ry="10" fill="#020617"/>
-      <g class="sleep">
+      <g class="hop">
         <!-- Tail -->
         <path d="M40 24 Q70 16 66 -8 Q62 -20 50 -14" fill="none" stroke="#e34c26" stroke-width="11" stroke-linecap="round"/>
         <!-- Ears -->
@@ -106,22 +110,24 @@
         <path d="M36 -30 L44 -56 L20 -42 Z" fill="#f1e05a" opacity="0.85"/>
         <!-- Antenna -->
         <path d="M0 -46 Q4 -68 16 -74" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
-        <circle cx="18" cy="-75" r="6" fill="#3178c6"/>
+        <circle cx="18" cy="-75" r="6" fill="#3572A5"/>
         <!-- Body -->
         <ellipse cx="0" cy="4" rx="52" ry="48" fill="url(#pet-body)"/>
         <!-- Freckles / Spots -->
-        <circle cx="-30" cy="20" r="5" fill="#3178c6" opacity="0.65"/>
-        <circle cx="32" cy="16" r="4" fill="#3178c6" opacity="0.65"/>
+        <circle cx="-30" cy="20" r="5" fill="#3572A5" opacity="0.65"/>
+        <circle cx="32" cy="16" r="4" fill="#3572A5" opacity="0.65"/>
         <!-- Cheeks -->
         <ellipse cx="-29" cy="4" rx="8" ry="4.5" fill="#ff7aa8" opacity="0.5"/>
         <ellipse cx="29" cy="4" rx="8" ry="4.5" fill="#ff7aa8" opacity="0.5"/>
         <!-- Face -->
         
-        <path d="M-24 -6 Q-17 0 -10 -6" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
-        <path d="M10 -6 Q17 0 24 -6" fill="none" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
-        <circle cx="0" cy="8" r="3.5" fill="#0f172a" opacity="0.75"/>
-        <text class="zzz" x="48" y="-36" font-family="ui-monospace, monospace" font-size="16" font-weight="700" fill="#a7f3d0">z</text>
-        <text class="zzz" x="62" y="-54" font-family="ui-monospace, monospace" font-size="20" font-weight="700" fill="#fde68a" style="animation-delay:0.8s">Z</text>
+        <g class="blink">
+          <ellipse cx="-17" cy="-6" rx="6.5" ry="8" fill="#0f172a"/>
+          <ellipse cx="17" cy="-6" rx="6.5" ry="8" fill="#0f172a"/>
+          <circle cx="-15" cy="-9" r="2.3" fill="#ffffff"/>
+          <circle cx="19" cy="-9" r="2.3" fill="#ffffff"/>
+        </g>
+        <path d="M-8 8 Q0 15 8 8" fill="none" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
         <!-- Feet -->
         <ellipse cx="-22" cy="50" rx="14" ry="8" fill="#0f172a" opacity="0.75"/>
         <ellipse cx="22" cy="50" rx="14" ry="8" fill="#0f172a" opacity="0.75"/>
@@ -129,15 +135,15 @@
     </g>
 
     <!-- Language Pills -->
-    <g transform="translate(201.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#e34c26" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#e34c26"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">HTML</text></g><g transform="translate(323.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#f1e05a" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#f1e05a"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">JavaScript</text></g><g transform="translate(445.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#3178c6" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#3178c6"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">TypeScript</text></g><g transform="translate(567.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#b07219" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#b07219"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">Java</text></g>
+    <g transform="translate(201.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#e34c26" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#e34c26"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">HTML</text></g><g transform="translate(323.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#f1e05a" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#f1e05a"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">JavaScript</text></g><g transform="translate(445.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#3572A5" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#3572A5"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">Python</text></g><g transform="translate(567.0 308)"><rect width="112" height="26" rx="13" fill="#061219" fill-opacity="0.78" stroke="#3178c6" stroke-opacity="0.75" stroke-width="1.2"/><circle cx="15" cy="13" r="4.5" fill="#3178c6"/><text x="26" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#e2e8f0">TypeScript</text></g>
   </g>
 
   <!-- Footer Stats -->
-  <text x="36" y="410" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" font-weight="700" fill="#f8fafc">95</text>
+  <text x="36" y="410" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" font-weight="700" fill="#f8fafc">99</text>
   <text x="82" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="14" fill="#cbd5e1">contributions this year · baby</text>
-  <text x="36" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" fill="#94a3b8">Resting until the next commit.</text>
+  <text x="36" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" fill="#94a3b8">1/13 weeks toward full meter.</text>
 
-  <text x="508" y="404" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#94a3b8">STREAK 0/13 WEEKS</text>
-  <rect x="508" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="534" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="560" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="586" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="612" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="638" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="664" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="690" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="716" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="742" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="768" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="794" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="820" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/>
+  <text x="508" y="404" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#94a3b8">STREAK 1/13 WEEKS</text>
+  <rect x="508" y="418" width="20" height="14" rx="4" fill="#e34c26" opacity="1"/><rect x="534" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="560" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="586" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="612" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="638" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="664" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="690" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="716" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="742" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="768" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="794" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="820" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/>
   <text x="844" y="458" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#475569">self-hosted · github actions</text>
 </svg>
