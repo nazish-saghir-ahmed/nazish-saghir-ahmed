@@ -94,7 +94,7 @@
     <text x="44" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.6" fill="#E5EE4E">CODE PET · @NAZISH-SAGHIR-AHMED</text>
     <g transform="translate(674 36)">
       <rect width="162" height="26" rx="13" fill="#A21517"/>
-      <text x="81" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">WEEK 1 · ACTIVE</text>
+      <text x="81" y="17" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#FFFFFF">WEEK 2 · ACTIVE</text>
     </g>
 
     <!-- Creature -->
@@ -139,11 +139,11 @@
   </g>
 
   <!-- Footer Stats -->
-  <text x="36" y="410" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" font-weight="700" fill="#f8fafc">97</text>
-  <text x="82" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="14" fill="#cbd5e1">contributions this year · baby</text>
-  <text x="36" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" fill="#94a3b8">1/13 weeks toward full meter.</text>
+  <text x="36" y="410" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="32" font-weight="700" fill="#f8fafc">101</text>
+  <text x="99" y="408" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="14" fill="#cbd5e1">contributions this year · baby</text>
+  <text x="36" y="436" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif" font-size="13" fill="#94a3b8">2/13 weeks toward full meter.</text>
 
-  <text x="508" y="404" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#94a3b8">STREAK 1/13 WEEKS</text>
-  <rect x="508" y="418" width="20" height="14" rx="4" fill="#e34c26" opacity="1"/><rect x="534" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="560" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="586" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="612" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="638" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="664" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="690" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="716" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="742" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="768" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="794" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="820" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/>
+  <text x="508" y="404" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#94a3b8">STREAK 2/13 WEEKS</text>
+  <rect x="508" y="418" width="20" height="14" rx="4" fill="#e34c26" opacity="1"/><rect x="534" y="418" width="20" height="14" rx="4" fill="#e34c26" opacity="1"/><rect x="560" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="586" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="612" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="638" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="664" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="690" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="716" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="742" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="768" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="794" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/><rect x="820" y="418" width="20" height="14" rx="4" fill="#1e293b" opacity="0.55"/>
   <text x="844" y="458" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#475569">self-hosted · github actions</text>
 </svg>
